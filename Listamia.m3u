@@ -1,0 +1,27 @@
+#EXTM3U
+
+# ===== NOTICIAS =====
+
+#EXTINF:-1 group-title="Noticias" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRj95U-J12pkFTaFqd7xe9TM1KltqxLtxxtjq1B4dzEDA&s=10",Telemundo
+https://list.iptvcat.net/my_list/s/51e8c0220e912b34435268829a743f71.m3u8
+
+#EXTINF:-1 group-title="Noticias" tvg-logo="https://static.wikia.nocookie.net/tvcable/images/a/a6/TelemundoInternacionalLA.png/revision/latest?cb=20170623194522&path-prefix=es",Telemundo Internacional
+https://list.iptvcat.net/my_list/s/51e8c0220e912b34435268829a743f71.m3u8
+
+#EXTINF:-1 group-title="Noticias" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZdmYYEF3u0p9QmmElBG5vZmdA63pF348X9IrEvHl9&s=10",Telemundo Centroamérica
+https://list.iptvcat.net/my_list/s/0ace30b34e8801f7a44e07e3d774b2e7.m3u8
+
+#EXTINF:-1 group-title="Noticias" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ9686mjM-wf54LTVNq3Zy5dC0puyPALW3rZ2pxBhyU_Q&s=10",Telemundo 51
+https://list.iptvcat.net/my_list/s/70503bf625bcbe9940d82fc9c4bf3f2e.m3u8
+
+#EXTINF:-1 group-title="Noticias" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Telemundo_logo_2018.svg/1280px-Telemundo_logo_2018.svg.png",Telemundo West
+https://list.iptvcat.net/my_list/s/1e29800b0e665bafe692290cd0b4588d.m3u8
+
+#EXTINF:-1 group-title="Noticias" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfX-ecYMDB8Fg7--izkgoqS9W0-HmunzMF0J4bXl3Saw&s=10",Univision
+https://list.iptvcat.net/my_list/s/7d1bb2960c20db4bed9b373332e38a46.m3u8
+
+
+# ===== HONDURAS =====
+
+#EXTINF:-1 group-title="Honduras" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0ZWt1K6TEiOGMQ_ilmY1SlCblVt0zE-E6uq_etPxyPQ&s=10",Azteca Honduras
+https://list.iptvcat.net/my_list/s/2bc713fdf18c2bff800ee9f5b4ac22ed.m3u8
