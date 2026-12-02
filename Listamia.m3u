@@ -1,29 +1,19 @@
 #EXTM3U
-#EXTINF:0 tvg-country="US" tvg-logo="" group-title="",NBCU Telemundo Texas
-https://nbcu-telemundotexas-firetv.amagi.tv/playlist.m3u8?checkedby:iptvcat.net
-#EXTINF:0 tvg-country="US" tvg-logo="" group-title="",Telemundo East HD (1080p)
+#EXTINF:0 tvg-country="US" tvg-logo="https://imgx.fubo.tv/station_logos/telemundo_c.png" group-title="Noticias",Telemundo
 https://streamer1.nexgen.bz/TELEMUNDO/index.m3u8?checkedby:iptvcat.net
-#EXTINF:0 tvg-country="US" tvg-logo="" group-title="",Telemundo Internacional Central America (1080p)
-http://190.60.46.156:8089/TELEMUNDO/index.m3u8?checkedby:iptvcat.net
-#EXTINF:0 tvg-country="US" tvg-logo="" group-title="",Telemundo Internacional
+#EXTINF:0 tvg-country="US" tvg-logo="https://imgx.fubo.tv/station_logos/telemundo_c.png" group-title="Noticias",Telemundo Internacional
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/54.m3u8?checkedby:iptvcat.net
-#EXTINF:0 tvg-country="US" tvg-logo="" group-title="",Telemundo WKAQ-TV (1080p)
+#EXTINF:0 tvg-country="US" tvg-logo="https://imgx.fubo.tv/station_logos/telemundo_c.png" group-title="Noticias",Telemundo West
 http://38.107.110.140:61400/play/a07a/index.m3u8?checkedby:iptvcat.net
-#EXTINF:0 tvg-country="US" tvg-logo="https://imgx.fubo.tv/station_logos/telemundo_c.png" group-title="",Telemundo WTMO-CD (720p)
+#EXTINF:0 tvg-country="US" tvg-logo="https://imgx.fubo.tv/station_logos/telemundo_c.png" group-title="Noticias",Telemundo 51
 https://d368vp0qqzvkid.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_nbc-direct/adcee832-5511-4ed1-bcef-58616c0f530f/4.m3u8?checkedby:iptvcat.net
-#EXTINF:0 tvg-country="US" tvg-logo="https://imgx.fubo.tv/station_logos/telemundo_c.png" group-title="",Telemundo West (720p)
-http://45.5.117.57:8900/play/a058/index.m3u8?checkedby:iptvcat.net
-#EXTINF:0 tvg-country="MX" tvg-logo="" group-title="",Univision Latin America (1080p)
+#EXTINF:0 tvg-country="MX" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/1280px-Logo_Univision_2019.svg.png" group-title="Noticias",Univision
 http://190.93.224.42/UNIVISION/index.m3u8?checkedby:iptvcat.net
-#EXTINF:0 tvg-country="AR" tvg-logo="" group-title="Sport",ESPN Premium HD
+#EXTINF:0 tvg-country="AR" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/7zpcyf1707916649.png" group-title="Deportes",ESPN Premium
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8?checkedby:iptvcat.net
-#EXTINF:0 tvg-country="MX" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Sport",ESPN Latin America Mexico (1080p)
+#EXTINF:0 tvg-country="MX" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Deportes",ESPN Mexico
 http://168.228.44.241:9997/play/a06p/index.m3u8?checkedby:iptvcat.net
-#EXTINF:0 tvg-country="CO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png" group-title="Sport",ESPN 2 Latin America Colombia (1080p)
-http://38.211.118.56:50002/play/a0fa/index.m3u8?checkedby:iptvcat.net
-#EXTINF:0 tvg-country="US" tvg-logo="" group-title="Sport",ESPN Latin America Colombia (1080p)
-http://181.78.211.244:8005/play/a08q/index.m3u8?checkedby:iptvcat.net
-#EXTINF:0 tvg-country="AR" tvg-logo="" group-title="Sport",TyC Sports
+#EXTINF:0 tvg-country="AR" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png" group-title="Deportes",TyC Sports
 https://live-04-11-tyc-app-web.vodgc.net/tyc24/index.m3u8?checkedby:iptvcat.net
-#EXTINF:0 tvg-country="HN" tvg-logo="" group-title="Sport",Deportes TVC (720p)
+#EXTINF:0 tvg-country="HN" tvg-logo="https://www.deportestvc.com/images/deportes/logos/logo-deportes-primary-yellow-stripes_og.webp" group-title="Deportes",Deportes TVC (720p)
 https://streaming.onnethn.com/DEPORTES_TVC/playlist.m3u8?checkedby:iptvcat.net
