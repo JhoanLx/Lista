@@ -41,8 +41,80 @@ http://181.209.37.74:8001/play/a0ee/index.m3u8?token=miguel2026
 http://181.209.37.74:8001/play/a07f/index.m3u8?token=miguel2026
 #EXTINF:-1 tvg-country="MX" tvg-logo="https://mexico.mom-gmr.org/uploads/tx_lfrogmom/media/11512-1329_import.png" group-title="Novelas",El Canal  de las Estrellas
 http://181.209.37.74:8001/play/a07x/index.m3u8?token=miguel2026
-
-
+#EXTINF:-1 tvg-id="movistar-laliga-fhd" tvg-logo="https://logo.m3uassets.com/movistarlaliga.png" group-title="Deportes",Movistar LaLiga
+http://iptvgo.cc/live/Will1/Will1/663644.m3u8
+#EXTINF:-1 tvg-id="liga-de-campeones-hd" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/hktwpa1654941198.png" group-title="Deportes",Movistar Liga De Campeones
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/616.m3u8
+#EXTINF:0 tvg-country="HN" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/5/5f/Azteca_Honduras_2013.png/revision/latest/scale-to-width-down/228?cb=20210513180623&path-prefix=es" group-title="Honduras",Azteca Honduras
+https://mdstrm.com/live-stream-playlist/65a1d2fd7e7f14355550d570.m3u8?checkedby:iptvcat.net
+#EXTINF:0 tvg-country="HN" tvg-logo="https://yt3.googleusercontent.com/QnYaz47Rigx0I1BIFBTu2HBCXgyXtZT22hknreRuelvHUpRzYIDexQgsMdq3SS7byj3yeDJko9I=s900-c-k-c0x00ffffff-no-rj" group-title="Honduras",CCI Channel
+https://livestream.mediacci.com/ccitv/index.m3u8?checkedby:iptvcat.net
+#EXTINF:0 tvg-country="HN" tvg-logo="https://upload.wikimedia.org/wikipedia/en/2/20/Canal11HN2010.png" group-title="Honduras",Canal 11
+https://redirector.rudo.video/hls-video/c54ac2799874375c81c1672abb700870537c5223/canal11hn/canal11hn.smil/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:0 tvg-country="HN" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQfEO_W4EpYlnD86-mB7B5pBkODw2AIkjkaly_fL0_m8TC7cA14zAHL78&s=10" group-title="Honduras",Canal 28
+https://s.emisoras.tv:8081/atv/index.m3u8?checkedby:iptvcat.net
+#EXTINF:0 tvg-country="HN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/ad/Canal_5_HN_logo_2019.png" group-title="Honduras",Canal 5 El Líder
+https://mdstrm.com/live-stream-playlist/6287fda8ea3b8b397d1ca2ed.m3u8?checkedby:iptvcat.net
+#EXTINF:0 tvg-country="HN" tvg-logo="https://i.imgur.com/pUnenh6.png" group-title="Honduras",Choluteca TV 
+https://s.emisoras.tv:8081/cholutecatv/index.m3u8?checkedby:iptvcat.net
+#EXTINF:0 tvg-country="HN" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8GrZa7ejlVBwTzvxd2G5Nu73JFwD_j7e3wo0-ZVAb-lqKn2iITQiUTtc&s=10" group-title="Honduras",DTV 
+https://s.emisoras.tv:8081/dtv/index.m3u8?checkedby:iptvcat.net
+#EXTINF:0 tvg-country="HN" tvg-logo="https://play-lh.googleusercontent.com/XCdvGg_vwapCL9z4APb1S-WB6ychFe-Rl1yFQ3VUfTbk2IcsO4-drrwylQIOVuaAldyfoOn-DDhS9L-PQ6QOEw" group-title="Honduras",Dios Te Ve 
+https://s.emisoras.tv:8081/diostevetv/index.m3u8?checkedby:iptvcat.net
+#EXTINF:0 tvg-country="HN" tvg-logo="https://image.roku.com/developer_channels/prod/02505b330e44a59b5cbbf0b595e757d0dadc776b5c0aec342f53d571c766bc2d.png" group-title="Honduras",Dios Te Ve Kids 
+https://s.emisoras.tv:8081/diostevekids/index.m3u8?checkedby:iptvcat.net
+#EXTINF:0 tvg-country="HN" tvg-logo="https://ednhn.com/wp-content/uploads/2023/03/Logo-EDN-TV-Plano.jpg" group-title="Honduras",EDN TV 
+https://60417ddeaf0d9.streamlock.net/edntv/videoedntv/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:0 tvg-country="HN" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToPKb2DWF2fscVQ2KPfDvmIDRt91mVjOl4e9c_IFJHyZTlJShZql5iljo&s=10" group-title="Honduras",Ebenezer TV 
+https://5e85d90130e77.streamlock.net/6010/ngrp:6010_all/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:0 tvg-country="HN" tvg-logo="https://play-lh.googleusercontent.com/bHeJdQQpTIDXm2H5lUEzJwiwncNoMemqeL9490o3aZxujqlG2NpDP7HOVk-_k-NzPxRxHb2tMWdmvmxTNpStay0=w240-h480-rw" group-title="Honduras",Girasol TV 
+https://s.emisoras.tv:8081/girasoltv/index.m3u8?checkedby:iptvcat.net
+#EXTINF:0 tvg-country="HN" tvg-logo="https://www.globotvhonduras.com/assets/images/logotipo-globotv-vectores-small.png-741x472.png" group-title="Honduras",Globo TV
+https://stream.radiosmundiales.com/hls/globotvhonduras/globotvhonduras.m3u8?checkedby:iptvcat.net
+#EXTINF:0 tvg-country="HN" tvg-logo="https://play-lh.googleusercontent.com/zYk23yMtEGbqmQE9NE3OYZcBGQIfxuKV7mCwUBGRGOjcWPB6qpN9gHrYOvWxrlacpqzfMltHU5E4QT0aAUxh0w" group-title="Honduras",ICN Digital
+https://streaming.icndigital.com/live_output/icn_live_stream_1.m3u8?checkedby:iptvcat.net
+#EXTINF:0 tvg-country="HN" tvg-logo="https://yt3.googleusercontent.com/IKDpri0yITo8_5CLkIDlm3YWJtIB5Mk9VTJuHsaFWScranCmbpRt0zT3BMPZcWi71lctNPhFJw=s900-c-k-c0x00ffffff-no-rj" group-title="Honduras",JBN TV 
+https://us-mia1-p-e-ml19.cdn.vcstrm.com/jbn_live/enlace/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:0 tvg-country="HN" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTQs_N_-W5pCOcUcviF05uLWa-_DffW9DtQ85bmFN-UcOtckfdjEMaHwiU&s=10" group-title="Honduras",RSV Honduras 
+https://stmv2.srvif.com/rsvhonduras/rsvhonduras/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:0 tvg-country="HN" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFSuSRFzUh95q-5etNx4qEutBvFiZmr2rwW17ozHxQ_fD0L90-iU2pxok&s=10" group-title="Honduras",Suyapa TV 
+https://streamingcws30.com/suyapa2/videosuyapa2/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:0 tvg-country="HN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/ff/TSi_logo.png" group-title="Honduras",TSi 
+https://mdstrm.com/live-stream-playlist/6287fdc9303e3008289ab711.m3u8?checkedby:iptvcat.net
+#EXTINF:0 tvg-country="HN" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqenuW2nbTTsVeDauyuxEMW77cU6p7alCLc4GQr579NVBHaoz604-hVAM&s=10" group-title="Honduras",TV Centro HD 
+https://cloud2.streaminglivehd.com:1936/8032/8032/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:0 tvg-country="HN" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNdMRoYx2gqQGJFJ1I0LhbNTsybpUW8qcIxQod43lGWpv0l1x3MCWLgs0&s=10" group-title="Honduras",TV Estrella 
+https://s.emisoras.tv:8081/tve/index.m3u8?checkedby:iptvcat.net
+#EXTINF:0 tvg-country="HN" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtPFKPB83IPyelHnVVWG46NW2FMk0o5pIpCmMjuN9IiJ_66EXbrLC6rKY_&s=10" group-title="Honduras",Teleceiba 
+http://45.238.141.222:8000/play/a0pf/index.m3u8?checkedby:iptvcat.net
+#EXTINF:0 tvg-country="HN" tvg-logo="https://m.media-amazon.com/images/I/41aUpPEMHqL.png" group-title="Honduras",Telemas 
+https://s.emisoras.tv:8081/telemas/index.m3u8?checkedby:iptvcat.net
+#EXTINF:0 tvg-country="HN" tvg-logo="https://unetvhn.com/wp-content/uploads/2022/09/logo-1.png" group-title="Honduras",UNE TV 
+http://45.166.93.156:9999/play/a0jo/index.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-id="ho-hch" tvg-logo="https://cdn.prod.website-files.com/6584479d07aff3fd2a2570e2/67d08f311869d1269571ba6c_logo-hch.png" group-title="Honduras",HCH
+http://m3u.tvcluboficial.com/free/ReachBot/Kip/547.m3u8
+#EXTINF:-1 tvg-id="q-hubo-tv-hd-nacional" tvg-logo="https://i.imgur.com/yZmnfvj.png" group-title="Honduras",Q'Hubo TV
+https://amixtv.com:8081/qhubotv/index.fmp4.m3u8
+EXTINF:-1 tvg-id="rcv-tv-hd-nacional" tvg-logo="https://i.imgur.com/0TEeEFG.jpg" group-title="Honduras",RCV TV
+https://59d39900ebfb8.streamlock.net/rcv/rcv/playlist.m3u8
+#EXTINF:-1 tvg-id="rtv" tvg-logo="https://raw.githubusercontent.com/luiski90/luiskitv/refs/heads/main/logos/RTVHN.png" group-title="Honduras",RTV
+https://amixtv.com:8081/rtvhn/index.fmp4.m3u8
+#EXTINF:-1 tvg-id="sula-tv" tvg-logo="https://raw.githubusercontent.com/luiski90/luiskitv/refs/heads/main/logos/SulaTV.png" group-title="Honduras",Sula TV
+https://vs20.live.opencaster.com/multicabletv1_18dcd0b9/index.m3u8
+#EXTINF:-1 tvg-id="talanga-vision" tvg-logo="https://i.ibb.co/0cqcyz4/Logo-2020-azul-El-lider-de-la-zona.png" group-title="Honduras",Talanga Vision
+https://amixtv.com:8081/talangavision/tracks-v1a1/mono.ts.m3u8
+#EXTINF:-1 tvg-id="telecadena" tvg-logo="https://raw.githubusercontent.com/luiski90/luiskitv/refs/heads/main/logos/Telecadena.png" group-title="Honduras",Telecadena
+https://mdstrm.com/live-stream-playlist/6444304a7c35450938089b24.m3u8
+#EXTINF:-1 tvg-id="telepais" tvg-logo="https://raw.githubusercontent.com/luiski90/luiskitv/refs/heads/main/logos/TelePaisHN.png" group-title="Honduras",TelePaís
+https://viewhn.com/teleprogreso/live/chunks.m3u8
+#EXTINF:-1 tvg-id="vtv-sd-nacional" tvg-logo="https://i.imgur.com/CsPkwD5.png" group-title="Honduras",VTV
+https://ddycmnicl95kp.cloudfront.net/live/tzjntcuz6gj2/master.m3u8
+#EXTINF:0 tvg-country="MX" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/62/Tlnovelas_logo_2021.png" group-title="Novelas",Tlnovelas Mexico
+http://167.249.23.102:8000/play/a0g8/index.m3u8?checkedby:iptvcat.net
+#EXTINF:0 tvg-country="US" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3a/Logo_TNT_Novelas.png" group-title="Novelas",TNT Novelas
+http://190.93.224.42/TNT-NOVELAS/index.m3u8?checkedby:iptvcat.net
+#EXTINF:0 tvg-country="CO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/ab/RCN_Novelas_logo_2019.png" group-title="Novelas",RCN Novelas
+https://streaming.onnethn.com/RCN_NOVELAS/playlist.m3u8?checkedby:iptvcat.net
 
 
 
