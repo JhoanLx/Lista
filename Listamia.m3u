@@ -17,3 +17,9 @@ http://168.228.44.241:9997/play/a06p/index.m3u8?checkedby:iptvcat.net
 https://live-04-11-tyc-app-web.vodgc.net/tyc24/index.m3u8?checkedby:iptvcat.net
 #EXTINF:0 tvg-country="HN" tvg-logo="https://www.deportestvc.com/images/deportes/logos/logo-deportes-primary-yellow-stripes_og.webp" group-title="Deportes",Deportes TVC (720p)
 https://streaming.onnethn.com/DEPORTES_TVC/playlist.m3u8?checkedby:iptvcat.net
+#EXTINF:-1 tvg-country="AR" tvg-logo="https://secure.espncdn.com/watchespn/images/channels/e748f3c0-3f7c-3088-a90a-0ccb2588e0ed.png" group-title="Deportes",ESPN
+http://181.209.37.74:8001/play/a099/index.m3u8?token=miguel2026
+#EXTINF:-1 tvg-country="AR" tvg-logo="https://secure.espncdn.com/watchespn/images/channels/017f41a2-ef4f-39d3-9f45-f680b88cd23b.png" group-title="Deportes",ESPN 2
+http://181.209.37.74:8001/play/a098/index.m3u8?token=miguel2026
+
+
