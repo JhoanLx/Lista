@@ -7,7 +7,7 @@ http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/54.m3u8?checkedby:ipt
 http://38.107.110.140:61400/play/a07a/index.m3u8?checkedby:iptvcat.net
 #EXTINF:0 tvg-country="US" tvg-logo="https://imgx.fubo.tv/station_logos/telemundo_c.png" group-title="Noticias",Telemundo 51
 https://d368vp0qqzvkid.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_nbc-direct/adcee832-5511-4ed1-bcef-58616c0f530f/4.m3u8?checkedby:iptvcat.net
-#EXTINF:0 tvg-country="MX" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Logo_Univision_2019.svg/1280px-Logo_Univision_2019.svg.png" group-title="Noticias",Univision
+#EXTINF:0 tvg-country="MX" tvg-logo="https://peopleenespanol.com/thmb/re5yDii117343zcEv2ZMBJN-l7Y=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/Univision-39d4b9cf264a412a8644c4b5605e05f6.png" group-title="Noticias",Univision
 http://190.93.224.42/UNIVISION/index.m3u8?checkedby:iptvcat.net
 #EXTINF:0 tvg-country="AR" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/7zpcyf1707916649.png" group-title="Deportes",ESPN Premium
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8?checkedby:iptvcat.net
@@ -15,11 +15,33 @@ http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/116.m3u8?checkedby:ip
 http://168.228.44.241:9997/play/a06p/index.m3u8?checkedby:iptvcat.net
 #EXTINF:0 tvg-country="AR" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/TyC_Sports_logo.svg/960px-TyC_Sports_logo.svg.png" group-title="Deportes",TyC Sports
 https://live-04-11-tyc-app-web.vodgc.net/tyc24/index.m3u8?checkedby:iptvcat.net
-#EXTINF:0 tvg-country="HN" tvg-logo="https://www.deportestvc.com/images/deportes/logos/logo-deportes-primary-yellow-stripes_og.webp" group-title="Deportes",Deportes TVC (720p)
+#EXTINF:0 tvg-country="HN" tvg-logo="https://www.deportestvc.com/images/deportes/logos/logo-deportes-primary-yellow-stripes_og.webp" group-title="Deportes",Deportes TVC
 https://streaming.onnethn.com/DEPORTES_TVC/playlist.m3u8?checkedby:iptvcat.net
 #EXTINF:-1 tvg-country="AR" tvg-logo="https://secure.espncdn.com/watchespn/images/channels/e748f3c0-3f7c-3088-a90a-0ccb2588e0ed.png" group-title="Deportes",ESPN
 http://181.209.37.74:8001/play/a099/index.m3u8?token=miguel2026
 #EXTINF:-1 tvg-country="AR" tvg-logo="https://secure.espncdn.com/watchespn/images/channels/017f41a2-ef4f-39d3-9f45-f680b88cd23b.png" group-title="Deportes",ESPN 2
 http://181.209.37.74:8001/play/a098/index.m3u8?token=miguel2026
+#EXTINF:-1 tvg-country="AR" tvg-logo="https://wmub.tv/wp-content/uploads/sites/50/2021/06/ESPN-3-logo-transparent.png" group-title="Deportes",ESPN 3
+http://181.209.37.74:8001/play/a09a/index.m3u8?token=miguel2026
+#EXTINF:-1 tvg-country="AR" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/3840px-ESPN_4_logo.svg.png" group-title="Deportes",ESPN 4
+http://181.209.37.74:8001/play/a084/index.m3u8?token=miguel2026
+#EXTINF:-1 tvg-country="AR" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5a/DSports.png" group-title="Deportes",DSPORTS
+http://181.209.37.74:8001/play/a0ef/index.m3u8?token=miguel2026
+#EXTINF:-1 tvg-country="AR" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/83/DSports2.png" group-title="Deportes",DSPORTS 2
+http://181.209.37.74:8001/play/a0ee/index.m3u8?token=miguel2026
+#EXTINF:-1 tvg-country="AR" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/87/DeporTV_%282020_Logo_oficial%29.png" group-title="Deportes",DeporTV
+http://181.209.37.74:8001/play/a07f/index.m3u8?token=miguel2026
+#EXTINF:-1 tvg-country="MX" tvg-logo="https://mexico.mom-gmr.org/uploads/tx_lfrogmom/media/11512-1329_import.png" group-title="Novelas",El Canal  de las Estrellas
+http://181.209.37.74:8001/play/a07x/index.m3u8?token=miguel2026
+#EXTINF:-1 tvg-id="ESPN5LatinAmerica.us@South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/ESPN_5_logo.svg/960px-ESPN_5_logo.svg.png" group-title="Deportes",ESPN 5
+http://181.78.12.119:16123/play/ch19/index.m3u8
+#EXTINF:-1 tvg-id="ESPN6LatinAmerica.us@SD" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/ESPN_6_logo.svg/960px-ESPN_6_logo.svg.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36" group-title="Sports",ESPN 6
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
+https://360tv-live1.boldmss.com/ESPN_6/ESPN_6.isml/ESPN_6.m3u8
+#EXTINF:-1 tvg-id="ESPN7LatinAmerica.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/ESPN_7_logo.svg/960px-ESPN_7_logo.svg.png" group-title="Deportes",ESPN 7
+https://barinaslive1.boldmss.com/ESPN_7/ESPN_7.isml/ESPN_7.m3u8
+#EXTINF:-1 tvg-id="ESPNDeportes.us@HD" tvg-logo="https://imgx.fubo.tv/station_logos/espn-hd-deportes_c.png" group-title="Deportes",ESPN Deportes
+http://168.228.44.241:9998/play/a0dz/index.m3u8
+
 
 
